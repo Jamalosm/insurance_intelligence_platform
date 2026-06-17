@@ -1,0 +1,39 @@
+# Virtual Environment
+venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Alembic
+alembic/versions/__pycache__/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Environment
+.env.*
